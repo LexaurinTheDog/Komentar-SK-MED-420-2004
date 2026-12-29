@@ -33,7 +33,7 @@ Každá jednotka obsahuje doslovné znenie ustanovenia, prípadné poznámky pod
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a nebolo ručne upravované; odkazy v tvare [1], [4a] a pod. sú poznámky pod čiarou zo zdroja. Výklad vychádza zo samotného textu zákona a jeho vnútornej systematiky, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie.** Iné predpisy sa uvádzajú len tak, ako ich uvádza zákon alebo jeho poznámky pod čiarou. Ak text zákona obsahuje nepresnosti alebo odkazy bez zodpovedajúcej poznámky (napríklad odkaz „9)“ v § 11 ods. 4 alebo formuláciu „ihneď a z dôležitých dôvodov“ v § 14 ods. 7), komentár na to pri príslušnom ustanovení upozorňuje. Príloha č. 2 (vzor knihy mediácií) je v textovom zdroji zachytená len nadpisom.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a nebolo ručne upravované; odkazy v tvare [1], [4a] a pod. sú poznámky pod čiarou zo zdroja. Výklad vychádza zo samotného textu zákona a jeho vnútornej systematiky, bez využitia komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Iné predpisy sa uvádzajú len tak, ako ich uvádza zákon alebo jeho poznámky pod čiarou. Ak text zákona obsahuje nepresnosti alebo odkazy bez zodpovedajúcej poznámky (napríklad odkaz „9)“ v § 11 ods. 4 alebo formuláciu „ihneď a z dôležitých dôvodov“ v § 14 ods. 7), komentár na to pri príslušnom ustanovení upozorňuje. Príloha č. 2 (vzor knihy mediácií) je v textovom zdroji zachytená len nadpisom.
 
 ## Licencia a výhrada
 

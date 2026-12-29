@@ -94,6 +94,13 @@ Zápis do registra pritom ešte neznamená oprávnenie vykonávať mediáciu ked
 
 Príklad: Dvaja susedia v spore o hranicu pozemku sa dohodnú na osobe zapísaného mediátora a podpíšu s ním dohodu o začatí mediácie. Až uzavretím tejto dohody (a jej zápisom do knihy mediácií alebo uložením v registri listín podľa § 14 ods. 2 a 3) sa mediácia začína.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžk/30/2018](https://www.nsud.sk/data/att/143/518345.a6a6c7.pdf) — 19. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžk-30-2018.md)
+  > „Podľa názoru kasačného súdu krajský súd síce správne poukázal na to, že u niektorých povolaní postačuje zápis do zákonom stanoveného zoznamu (registra) na získanie statusu osoby vykonávajúcej toto povolanie (napr. § 4 ods. 1 zákona č. 78/1992 Zb. o daňových poradcoch v znení neskorších predpisov, § 2 ods. 1 zákona č. 382/2004 Z.z. o znalcoch, tlmočníkoch a prekladateľoch v znení neskorších predpisov). To však nie je prípad mediátorov, u ktorých § 3 zákona č. 420/2004 Z.z. vyžaduje pre získanie statusu mediátora okrem zápisu do registra mediátorov aj uzavretie dohody o začatí mediácie.“
+  >
+  > „Argumentácia krajského súdu (bod 5 tohto rozsudku) je logická, avšak nenadväzuje na text zákona o mediácii, ktorý je možno v kontexte spomenutej právnej úpravy povolaní advokátov, daňových poradcov či znalcov nesystematický, pre posúdenie veci však musí byť rozhodujúci.“
+
 ### § 4 — Výkon činnosti mediátora
 
 **Znenie predpisu:**
@@ -157,6 +164,14 @@ Odsek 3 upravuje odmenu. Základom je dohoda mediátora so stranami; ak bol medi
 Odsek 4 odkazuje na osobitný predpis o právnej pomoci osobám v materiálnej núdzi. Odsek 5 ukladá povinnosť zriadiť a udržiavať kanceláriu zapisovanú do registra, pričom kanceláriou je aj kancelária v mediačnom centre. Odsek 6 zakladá zodpovednosť mediátora za škodu spôsobenú účastníkom podľa všeobecných ustanovení Občianskeho zákonníka (§ 415 až 450, poznámka [5]); s ňou súvisí prelomenie mlčanlivosti v § 6. Odsek 7 primerane vzťahuje na mediátora informačné povinnosti mediačného centra podľa § 11 ods. 5, 7 a 8, povinnosť vypracovať správu podľa § 11 ods. 6 len pri mediácii spotrebiteľských sporov, a umožňuje zverejniť informácie v priestoroch kancelárie, ak od mediátora nemožno spravodlivo požadovať webové sídlo.
 
 Príklad: Mediátor dohodne so spotrebiteľom a predajcom odmenu 300 eur. Spotrebiteľ môže zaplatiť najviac 20 eur (10 % by bolo 30 eur, uplatní sa nižší limit), zvyšných 280 eur hradí predajca.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžsk/109/2018](https://www.nsud.sk/data/att/bef/643320.2e29c3.pdf) — 27. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-109-2018.md)
+  > „Kasačný súd zhodne s krajským súdom konštatuje, že zákon č. 461/2003 Z. z. nerozlišuje pri vzniku, zániku alebo trvaní povinného nemocenského poistenia alebo povinného dôchodkového poistenia medzi príjmom zo samostatnej zárobkovej činnosti na základe živnostenského oprávnenia alebo na základe vykonávania inej samostatnej zárobkovej činnosti podľa osobitného predpisu … keď už samotné oprávnenie na výkon činnosti mediátora zakladá právo na podnikanie, keďže zákonodarca v ustanovení § 4 ods. 1 zákona č. 420/2004 Z. z. výkon činnosti mediátora považuje za podnikanie.“
+  >
+  > „skutočnosť, že podľa tvrdení žalobcu činnosť mediátora nevykonával nemá k predmetu súdneho prieskumu v danej veci žiadnu relevanciu, keď už samotné oprávnenie na výkon činnosti mediátora, resp. zápis do registra mediátorov zakladá postavenie SZČO a oprávnenie na dosahovanie príjmu z podnikania.“
+  *Poznámka:* Záver sa týka sociálneho poistenia; k statusu mediátora podľa § 3 (zápis do registra a dohoda o začatí mediácie) v inom kontexte pozri NS SR 1Sžk/30/2018.
 
 #### Mlčanlivosť
 
