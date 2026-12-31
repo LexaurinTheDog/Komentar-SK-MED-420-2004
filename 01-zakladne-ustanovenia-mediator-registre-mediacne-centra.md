@@ -101,6 +101,8 @@ Príklad: Dvaja susedia v spore o hranicu pozemku sa dohodnú na osobe zapísan�
   >
   > „Argumentácia krajského súdu (bod 5 tohto rozsudku) je logická, avšak nenadväzuje na text zákona o mediácii, ktorý je možno v kontexte spomenutej právnej úpravy povolaní advokátov, daňových poradcov či znalcov nesystematický, pre posúdenie veci však musí byť rozhodujúci.“
 
+**Samotný zápis a disciplinárna zodpovednosť.** V rozsudku 1Sžk/30/2018 (body 16 až 20) Najvyšší súd odmietol preniesť na mediátora pravidlá povolaní, pri ktorých stačí zápis v zozname. Policajtka bez dohody o začatí mediácie nezískala postavenie mediátora. Za týchto okolností ju nebolo možné disciplinárne postihnúť pre porušenie zákazu podľa § 48 ods. 6 zákona č. 73/1998 Z. z. Súd zrušil obe disciplinárne rozhodnutia a vec vrátil na ďalšie konanie. O miernejšom výklade pri pochybnostiach sa zmienil len na okraj, text zákona pokladal v tejto veci za jednoznačný. (ECLI:SK:NSSR:2019:3017200119.1)
+
 ### § 4 — Výkon činnosti mediátora
 
 **Znenie predpisu:**
